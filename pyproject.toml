@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logiflow_global_supplychain_analytics"
+version = "1.0.0"
+description = "Global Supply Chain & Freight Logistics Analytics Platform: Star Schema Warehouse, Multi-Modal Lane Profitability, Port Dwell Bottlenecks, and EOQ Inventory Optimization."
+readme = "README.md"
+authors = [
+    { name = "Abdussatar", email = "satarabdus692@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
